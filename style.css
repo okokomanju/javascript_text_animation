@@ -1,0 +1,33 @@
+@charset "UTF-8";
+h2 {
+  padding-top: 3rem;
+}
+
+p {
+  padding: 1rem;
+  box-sizing: border-box;
+  font-weight: bold;
+}
+
+.fade {
+  opacity: 0;
+}
+
+.spin {
+  /* 回転させる対象はインライン要素だと transform が効きにくいので inline-block にする */
+  display: inline-block;
+  transform-origin: center;
+}
+
+.color {
+  background-color: orange;
+}
+
+.line {
+  background-color: #0093E9;
+  width: 0;
+}
+
+.slide-in {
+  opacity: 0;
+}
